@@ -1,0 +1,25 @@
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden;background:#111;font-family:'Trebuchet MS',system-ui,sans-serif;color:#fff;touch-action:none;user-select:none}
+#c{position:fixed;inset:0;width:100%;height:100%}
+.hide{display:none!important}
+#hud{position:fixed;top:0;left:0;right:0;display:flex;gap:10px;padding:10px;align-items:flex-start;pointer-events:none;flex-wrap:wrap}
+.stat{background:#0008;border:1px solid #fff3;border-radius:12px;padding:6px 14px;backdrop-filter:blur(6px)}
+.stat small{display:block;font-size:10px;letter-spacing:2px;opacity:.7}.stat b{font-size:22px}
+#fxl{flex:1;font-size:18px;text-shadow:0 2px 4px #000;padding-top:6px}#fxl span{margin-right:12px;background:#0007;padding:3px 8px;border-radius:10px}
+.btns{pointer-events:auto;display:flex;gap:6px}.btns button{width:44px;height:44px;font-size:20px;padding:0}
+#banner{position:fixed;top:30%;width:100%;text-align:center;font-size:clamp(22px,5vw,48px);font-weight:900;letter-spacing:4px;text-shadow:0 0 20px #fff,0 4px 8px #000;opacity:0;pointer-events:none}
+#banner.show{animation:bn 3s ease}@keyframes bn{0%{opacity:0;transform:scale(.8)}15%,75%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(#2a1b5e88,#050310cc);text-align:center;padding:20px}
+h1{font-size:clamp(44px,12vw,110px);letter-spacing:8px;background:linear-gradient(#fff,#7fe9ff 50%,#b86bff);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 18px #6cf8)}
+h2{font-size:clamp(20px,4vw,34px);letter-spacing:3px;font-weight:400}.screen p{font-size:20px}.hint{font-size:14px!important;opacity:.7;line-height:1.6}
+button{font:inherit;font-size:18px;color:#fff;background:#ffffff1f;border:2px solid #fff6;border-radius:14px;padding:10px 28px;cursor:pointer;transition:.15s;pointer-events:auto}
+button:hover{background:#ffffff40;transform:scale(1.05)}.big{font-size:26px;padding:14px 50px;background:linear-gradient(#37d6ff,#7b4dff);border:none;box-shadow:0 0 24px #5ad8ff88}
+.screen{animation:fi .35s ease}@keyframes fi{from{opacity:0;transform:scale(.97)}}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(90px,150px));gap:12px}.grid .wide{grid-column:1/-1}.grid button{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:26px;padding:12px 8px}.grid button span{font-size:13px}
+.pill{border-radius:30px;padding:6px 18px;background:#0007;border:2px solid #ffd24a;color:#ffd24a;font-size:20px}.wal{position:absolute;top:14px;right:14px}div.pill{display:inline-block}
+#panel{overflow:auto;justify-content:flex-start;padding-top:28px}.cards{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;max-width:980px}
+.card{background:#0009;border:2px solid #fff3;border-radius:16px;padding:14px;width:200px;display:flex;flex-direction:column;gap:6px;align-items:center}.card.sel{border-color:#5ad8ff;box-shadow:0 0 18px #5ad8ff66}.card small{opacity:.75;font-size:12px}
+.card button.no{opacity:.45}.card button:disabled{opacity:.6;cursor:default}.prev{width:100%;height:100px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:42px}
+.av{width:46px;height:80px;position:relative;margin:auto}.av i{position:absolute;display:block}.av i:nth-child(1){left:13px;top:0;width:20px;height:20px;border-radius:50%}.av i:nth-child(2){left:8px;top:22px;width:30px;height:30px;border-radius:8px}.av i:nth-child(3){left:10px;top:54px;width:26px;height:24px;border-radius:5px}.av i:nth-child(4){left:12px;top:-3px;width:22px;height:10px;border-radius:10px 10px 0 0}
+.prof{width:min(420px,92vw)}.prof input{font:inherit;font-size:20px;text-align:center;background:#fff2;border:2px solid #fff5;border-radius:10px;color:#fff;padding:6px;width:100%}
+.rows,.hist{width:100%;max-width:420px}.rows p,.hist p{display:flex;justify-content:space-between;font-size:16px;padding:6px 0;border-bottom:1px solid #fff2}.hist{max-height:40vh;overflow:auto}.hist small{display:block;opacity:.6;font-size:11px}.bal{font-size:40px!important;color:#ffd24a}.pos{color:#7dff9a}.neg{color:#ff7d7d}#msg{min-height:22px;font-size:16px!important}
+.stat.pop{animation:pop .3s}@keyframes pop{50%{transform:scale(1.25);background:#ffb000aa}}

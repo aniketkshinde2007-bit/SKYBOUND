@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>SKYBOUND – Escape the Lost World</title><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div id="hud" class="hide"><div class="stat"><small>SCORE</small><b id="sc">0</b></div><div class="stat"><small>DISTANCE</small><b id="di">0m</b></div><div class="stat"><small>🪙 COINS</small><b id="cr">0</b></div><div id="fxl"></div><div class="btns"><button id="hp">⏸</button><button id="hs">🔊</button></div></div>
+<div id="banner"></div>
+<div id="menu" class="screen"><button id="walletBtn" class="pill wal">👛 <b id="wc">0</b></button><h1>SKYBOUND</h1><h2>Escape the Lost World</h2><p>Best score: <b id="mb">0</b></p>
+<div class="grid"><button id="playBtn" class="big wide">▶ PLAY GAME</button><button data-m="profile">👤<span>Profile</span></button><button data-m="shop">🛒<span>Character Shop</span></button><button data-m="env">🌍<span>Environments</span></button><button data-m="wallet">🪙<span>Wallet</span></button><button id="setBtn">⚙️<span>Settings</span></button></div>
+<p class="hint">← → move · ↑ / Space jump · ↓ slide · Esc pause · Mobile: swipe</p></div>
+<div id="panel" class="screen hide"></div>
+<div id="settings" class="screen hide"><h2>⚙️ Settings</h2><button id="soundBtn">Sound: ON</button><button id="backBtn">← Back</button></div>
+<div id="pause" class="screen hide"><h2>Paused</h2><button id="resumeBtn" class="big">▶ Resume</button><button id="quitBtn">Main menu</button></div>
+<div id="over" class="screen hide"><h2>Game Over</h2><p>Score <b id="os">0</b></p><p>Distance <b id="od">0</b> m · 🪙 +<b id="oc">0</b></p><p>Wallet 👛 <b id="ow">0</b> · Best <b id="ob">0</b></p><button id="againBtn" class="big">↻ Restart</button><button id="menuBtn">Main menu</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="audio.js"></script><script src="meta.js"></script><script src="game.js"></script></body></html>
